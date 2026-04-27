@@ -1,1 +1,1 @@
-# alumini-project
+# alumni-project
